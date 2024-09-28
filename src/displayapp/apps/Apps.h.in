@@ -47,6 +47,7 @@ namespace Pinetime {
     };
 
     enum class WatchFace : uint8_t {
+      Empty,
       Digital,
       Analog,
       PineTimeStyle,
